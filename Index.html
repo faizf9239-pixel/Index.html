@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Duaa ❤️</title>
+
+<style>
+body{
+  margin:0;
+  font-family: 'Georgia', serif;
+  text-align:center;
+  background: linear-gradient(to bottom right, #0f2027, #203a43, #2c5364);
+  color:#ffffff;
+  overflow:hidden;
+}
+
+section{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  padding:30px;
+}
+
+h1{
+  font-size:40px;
+}
+
+p{
+  font-size:20px;
+  max-width:700px;
+}
+
+button{
+  padding:12px 25px;
+  margin:10px;
+  font-size:18px;
+  border:none;
+  border-radius:25px;
+  cursor:pointer;
+}
+
+.yes{
+  background-color:#ff4b5c;
+  color:white;
+}
+
+.no{
+  background-color:gray;
+  color:white;
+}
+
+/* 🌟 Glowing Name Effect */
+.glow{
+  font-size:50px;
+  font-weight:bold;
+  color:#ff4b5c;
+  text-shadow: 
+    0 0 5px #ff4b5c,
+    0 0 10px #ff4b5c,
+    0 0 20px #ff1e56,
+    0 0 40px #ff1e56;
+  animation: glowPulse 1.5s infinite alternate;
+}
+
+@keyframes glowPulse{
+  from{
+    text-shadow: 
+      0 0 5px #ff4b5c,
+      0 0 10px #ff4b5c,
+      0 0 20px #ff1e56,
+      0 0 40px #ff1e56;
+  }
+  to{
+    text-shadow: 
+      0 0 10px #ff758c,
+      0 0 20px #ff758c,
+      0 0 30px #ff1e56,
+      0 0 50px #ff1e56;
+  }
+}
+
+</style>
+
+<script>
+function sayYes(){
+  document.getElementById("first").style.display="none";
+  document.getElementById("second").style.display="flex";
+}
+
+function sayNo(){
+  alert("Nice try 😌 But only YES is allowed ❤️");
+}
+</script>
+
+</head>
+
+<body>
+
+<!-- Page 1 -->
+<section id="first">
+<h1>Will You Be My Valentine? ❤️</h1>
+<button class="yes" onclick="sayYes()">Yes 💖</button>
+<button class="no" onclick="sayNo()">No 😏</button>
+</section>
+
+<!-- Page 2 -->
+<section id="second" style="display:none;">
+<h1>Thank Youuuuu ❤️</h1>
+<p>You just made this moment the most special one.</p>
+</section>
+
+<!-- Page 3 -->
+<section>
+<h1>Valentine Wishes 🌹</h1>
+<p>
+May your life shine with happiness.<br>
+May your smile never fade.<br>
+May Allah protect you always.<br>
+May every dream of yours come true.<br>
+And may love always surround your heart.
+</p>
+</section>
+
+<!-- Page 4 (Glowing Name Here) -->
+<section>
+<h1 class="glow">Duaa ✨</h1>
+<p>
+You are the calm in my chaos,<br>
+The light in my darkest night.<br>
+Even from miles away,<br>
+You still make everything feel right.
+</p>
+</section>
+
+<!-- Page 5 -->
+<section>
+<h1>Happy Valentine’s Day ❤️</h1>
+<p>
+Distance may keep us apart,<br>
+But it can never reduce what I feel.<br>
+Some connections are rare.<br>
+And you are one of them.
+</p>
+</section>
+
+</body>
+</html>
